@@ -1,0 +1,527 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reservations — The Little Winter Bakehouse</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="e44d5348cb580e16===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'cherry-red': '#C94B59',
+        'cranberry': '#A9364B',
+        'strawberry-milk': '#F3C5CA',
+        'blush-pink': '#F8DFDF',
+        'vanilla-cream': '#FFF6E9',
+        'soft-sage': '#A9B99C',
+        'warm-white': '#FFFCF8',
+        'primary': '#C94B59',
+        'on-primary': '#FFFEFE',
+        'secondary': '#A9364B',
+        'on-secondary': '#FFFCF8',
+        'tertiary': '#A9B99C',
+        'on-tertiary': '#283321',
+        'accent': '#A9364B',
+        'on-accent': '#FFFCF8',
+        'surface': '#FFF6E9',
+        'surface-container-low': '#FFFCF8',
+        'surface-container': '#F8DFDF',
+        'surface-container-high': '#F3C5CA',
+        'on-surface': '#5C1B28',
+        'on-surface-variant': '#6D3E47',
+        'outline': '#8F646C',
+        'outline-variant': '#E8CBD0',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'none': '0px',
+        'xs': '4px',
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'section-lg': '96px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Fraunces"', 'sans-serif'],
+        'headline': ['"Fraunces"', 'sans-serif'],
+        'title': ['"Fraunces"', 'sans-serif'],
+        'body': ['"Nunito Sans"', 'sans-serif'],
+        'label': ['"Nunito Sans"', 'sans-serif'],
+        'script': ['"Caveat"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '70px', letterSpacing: '-1px', fontWeight: '600' }],
+        'display-lg-mobile': ['34px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-md': ['48px', { lineHeight: '54px', letterSpacing: '-0.75px', fontWeight: '600' }],
+        'display-md-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.8px', fontWeight: '700' }],
+        'script-lg': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'script-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '200ms',
+        'image-hover': '400ms',
+        'surface-enter': '300ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'image-hover': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'image-hover': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&amp;family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&amp;family=Nunito+Sans:ital,opsz,wght@0,6..12,400;0,6..12,600;0,6..12,700;1,6..12,400&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="min-h-screen bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+
+  <!-- 1. ANNOUNCEMENT BAR -->
+  <div class="bg-secondary text-on-secondary border-b border-outline-variant">
+    <div class="max-w-7xl mx-auto px-gutter-lg py-gutter-sm flex items-center justify-center gap-gutter-sm text-center">
+      <svg class="w-3.5 h-3.5 text-strawberry-milk shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M12 1L14.3 9.7L23 12L14.3 14.3L12 23L9.7 14.3L1 12L9.7 9.7L12 1Z"></path>
+      </svg>
+      <p class="font-label text-label-md uppercase tracking-widest">
+        The Christmas collection has arrived!
+      </p>
+      <svg class="w-3.5 h-3.5 text-strawberry-milk shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M12 1L14.3 9.7L23 12L14.3 14.3L12 23L9.7 14.3L1 12L9.7 9.7L12 1Z"></path>
+      </svg>
+    </div>
+  </div>
+
+  <!-- 2. STICKY NAVIGATION (Shared Shell) -->
+  <header class="sticky top-0 z-40 bg-surface border-b border-outline-variant">
+    <div class="max-w-7xl mx-auto px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-lg">
+      <a href="../home/HomeDesktop.html" class="flex items-center gap-gutter-sm min-w-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-secondary rounded-sm">
+        <span class="w-10 h-10 rounded-full bg-surface-container border border-outline-variant flex items-center justify-center shrink-0" aria-hidden="true">
+          <svg class="w-6 h-6 text-secondary" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 15L16 7L26 15"></path>
+            <path d="M9 14V25H23V14"></path>
+            <path d="M13.5 25V20C13.5 18.6 14.6 17.5 16 17.5C17.4 17.5 18.5 18.6 18.5 20V25"></path>
+            <path d="M16 4L16.7 5.5L18.2 6.2L16.7 6.9L16 8.4L15.3 6.9L13.8 6.2L15.3 5.5L16 4Z" fill="currentColor" stroke="none"></path>
+          </svg>
+        </span>
+        <span class="font-display text-title-md md:text-title-lg text-on-surface tracking-tight leading-tight">
+          The Little Winter Bakehouse
+        </span>
+      </a>
+
+      <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-gutter-lg">
+        <a href="../home/HomeDesktop.html" class="font-label text-label-lg text-on-surface-variant hover:text-secondary transition-colors duration-state-change">Home</a>
+        <a href="../menu/MenuDesktop.html" class="font-label text-label-lg text-on-surface-variant hover:text-secondary transition-colors duration-state-change">Our Menu</a>
+        <a href="../home/HomeDesktop.html#story" class="font-label text-label-lg text-on-surface-variant hover:text-secondary transition-colors duration-state-change">Our Story</a>
+        <a href="../home/HomeDesktop.html#gallery" class="font-label text-label-lg text-on-surface-variant hover:text-secondary transition-colors duration-state-change">Gallery</a>
+        <a href="#top" class="font-label text-label-lg text-secondary border-b-2 border-primary pb-0.5">Reservations</a>
+        <a href="../visit/VisitUs.html" class="font-label text-label-lg text-on-surface-variant hover:text-secondary transition-colors duration-state-change">Visit Us</a>
+      </nav>
+
+      <div class="flex items-center gap-gutter-sm shrink-0">
+        <button id="music-toggle" type="button" aria-pressed="false" aria-label="Toggle winter café music" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full border border-outline-variant bg-surface-container-low text-on-surface hover:bg-surface-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-secondary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-body-md text-secondary" aria-hidden="true">music_note</span>
+          <span id="music-label" class="hidden sm:inline font-label text-label-md text-on-surface">Chimes Off</span>
+        </button>
+
+        <div class="relative inline-flex items-center">
+          <a href="../cart/CartDesktop.html" id="bag-button" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Shopping bag with 2 items" class="inline-flex items-center justify-center w-10 h-10 rounded-full border border-outline-variant bg-surface-container-low text-on-surface hover:border-secondary hover:bg-surface-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-secondary transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-body-lg" aria-hidden="true">shopping_bag</span>
+          </a>
+          <span id="bag-counter" data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" aria-hidden="true" class="absolute -top-1 -right-1 inline-flex items-center justify-center min-w-[20px] h-5 px-gutter-xs rounded-full bg-secondary text-on-secondary tabular-nums pointer-events-none">
+            <span id="bag-count-text" class="font-label text-label-md leading-none" data-design-text-token="label-md">2</span>
+          </span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- 3. STORYBOOK RESERVATIONS HEADER -->
+    <section class="relative bg-surface-container pt-section pb-section-lg overflow-hidden">
+      <div class="max-w-4xl mx-auto px-gutter-lg text-center flex flex-col items-center gap-gutter-sm">
+        <span class="font-script text-script-lg text-secondary">Save a warm corner by the window</span>
+        <h1 class="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance">
+          Reserve Your Winter Table
+        </h1>
+        <p class="font-body text-body-lg text-on-surface-variant text-pretty max-w-2xl">
+          Book a fairy-lit window nook for morning croissants, an afternoon hot chocolate date, or a festive Christmas Eve gathering.
+        </p>
+      </div>
+
+      <!-- Wavy Icing Divider -->
+      <div class="absolute bottom-0 inset-x-0 leading-none pointer-events-none" aria-hidden="true">
+        <svg class="w-full h-8 text-surface" viewBox="0 0 1440 48" preserveAspectRatio="none" fill="currentColor">
+          <path d="M0,24 C120,48 240,0 360,24 C480,48 600,0 720,24 C840,48 960,0 1080,24 C1200,48 1320,0 1440,24 L1440,48 L0,48 Z"></path>
+        </svg>
+      </div>
+    </section>
+
+    <!-- 4. RESERVATION FORM & SEATING PREVIEW -->
+    <section class="py-section bg-surface">
+      <div class="max-w-7xl mx-auto px-gutter-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+        <!-- Left: Booking Form -->
+        <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+          <form id="reservation-form" class="bg-surface-container-low rounded-lg border border-outline-variant p-gutter-xl flex flex-col gap-gutter-xl">
+
+            <!-- Step 1: Seating Area -->
+            <div class="flex flex-col gap-gutter-sm">
+              <div>
+                <span class="font-label text-label-sm uppercase tracking-widest text-secondary block">Step 1 · Choose Your Spot</span>
+                <h2 class="font-headline text-headline-sm text-on-surface">Preferred Seating</h2>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-sm">
+                <button type="button" data-seat="Window Nook" class="seat-card text-left p-gutter-md rounded-md border-2 border-primary bg-surface-container flex flex-col gap-1 transition-colors">
+                  <span class="material-symbols-outlined text-secondary" aria-hidden="true">window</span>
+                  <span class="font-title text-title-md text-on-surface">Window Nook</span>
+                  <span class="font-body text-body-sm text-on-surface-variant">Fairy lights &amp; street view · 2–4</span>
+                </button>
+
+                <button type="button" data-seat="Fireplace Corner" class="seat-card text-left p-gutter-md rounded-md border border-outline-variant bg-surface hover:border-secondary flex flex-col gap-1 transition-colors">
+                  <span class="material-symbols-outlined text-secondary" aria-hidden="true">chair</span>
+                  <span class="font-title text-title-md text-on-surface">Fireplace Corner</span>
+                  <span class="font-body text-body-sm text-on-surface-variant">Velvet booth &amp; hearth · 2–6</span>
+                </button>
+
+                <button type="button" data-seat="Fairy-Light Patio" class="seat-card text-left p-gutter-md rounded-md border border-outline-variant bg-surface hover:border-secondary flex flex-col gap-1 transition-colors">
+                  <span class="material-symbols-outlined text-secondary" aria-hidden="true">deck</span>
+                  <span class="font-title text-title-md text-on-surface">Fairy-Light Patio</span>
+                  <span class="font-body text-body-sm text-on-surface-variant">Heated garden terrace · 2–8</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Step 2: Date & Party Size -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-xs">
+                <label for="res-date" class="font-label text-label-md text-on-surface">Date</label>
+                <input id="res-date" type="date" value="2026-12-20" class="w-full rounded-md bg-surface border border-outline-variant px-gutter-md py-gutter-sm text-on-surface font-body text-body-md tabular-nums focus:border-secondary focus:ring-1 focus:ring-secondary">
+              </div>
+
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-md text-on-surface">Party Size</span>
+                <div class="flex items-center gap-gutter-xs">
+                  <button type="button" data-guests="2 Guests" class="guest-btn flex-1 py-gutter-sm rounded-full bg-primary text-on-primary font-label text-label-md transition-colors tabular-nums">2</button>
+                  <button type="button" data-guests="4 Guests" class="guest-btn flex-1 py-gutter-sm rounded-full bg-surface border border-outline-variant text-on-surface hover:border-secondary font-label text-label-md transition-colors tabular-nums">4</button>
+                  <button type="button" data-guests="6 Guests" class="guest-btn flex-1 py-gutter-sm rounded-full bg-surface border border-outline-variant text-on-surface hover:border-secondary font-label text-label-md transition-colors tabular-nums">6</button>
+                  <button type="button" data-guests="8 Guests" class="guest-btn flex-1 py-gutter-sm rounded-full bg-surface border border-outline-variant text-on-surface hover:border-secondary font-label text-label-md transition-colors tabular-nums">8+</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Step 3: Time Slots -->
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-on-surface">Available Time Slots</span>
+              <div class="flex flex-wrap items-center gap-gutter-xs">
+                <button type="button" data-time="10:30 AM" class="time-slot px-gutter-md py-gutter-xs rounded-full bg-surface border border-outline-variant text-on-surface hover:border-secondary font-label text-label-md tabular-nums transition-colors">10:30 AM</button>
+                <button type="button" data-time="12:30 PM" class="time-slot px-gutter-md py-gutter-xs rounded-full bg-surface border border-outline-variant text-on-surface hover:border-secondary font-label text-label-md tabular-nums transition-colors">12:30 PM</button>
+                <button type="button" data-time="4:00 PM" class="time-slot px-gutter-md py-gutter-xs rounded-full bg-surface border border-outline-variant text-on-surface hover:border-secondary font-label text-label-md tabular-nums transition-colors">4:00 PM</button>
+                <button type="button" data-time="6:30 PM" class="time-slot px-gutter-md py-gutter-xs rounded-full bg-primary text-on-primary font-label text-label-md tabular-nums transition-colors">6:30 PM</button>
+                <button type="button" data-time="8:00 PM" class="time-slot px-gutter-md py-gutter-xs rounded-full bg-surface border border-outline-variant text-on-surface hover:border-secondary font-label text-label-md tabular-nums transition-colors">8:00 PM</button>
+                <button type="button" disabled class="px-gutter-md py-gutter-xs rounded-full bg-surface-container-high text-on-surface border border-outline-variant font-label text-label-md tabular-nums cursor-not-allowed">9:00 PM (Full)</button>
+              </div>
+            </div>
+
+            <!-- Step 4: Guest Details -->
+            <div class="flex flex-col gap-gutter-md pt-gutter-md border-t border-dashed border-outline">
+              <div>
+                <span class="font-label text-label-sm uppercase tracking-widest text-secondary block">Step 2 · Guest Details</span>
+                <h2 class="font-headline text-headline-sm text-on-surface">Who is visiting?</h2>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <div class="flex flex-col gap-gutter-xs">
+                  <label for="guest-name" class="font-label text-label-md text-on-surface">Full Name</label>
+                  <input id="guest-name" type="text" required placeholder="Ananya Sharma" class="w-full rounded-md bg-surface border border-outline-variant px-gutter-md py-gutter-sm text-on-surface placeholder:text-on-surface-variant font-body text-body-md focus:border-secondary focus:ring-1 focus:ring-secondary">
+                </div>
+
+                <div class="flex flex-col gap-gutter-xs">
+                  <label for="guest-phone" class="font-label text-label-md text-on-surface">Phone Number</label>
+                  <input id="guest-phone" type="tel" required placeholder="+91 98201 44210" class="w-full rounded-md bg-surface border border-outline-variant px-gutter-md py-gutter-sm text-on-surface placeholder:text-on-surface-variant font-body text-body-md tabular-nums focus:border-secondary focus:ring-1 focus:ring-secondary">
+                </div>
+              </div>
+
+              <div class="flex flex-col gap-gutter-xs">
+                <label for="guest-email" class="font-label text-label-md text-on-surface">Email Address</label>
+                <input id="guest-email" type="email" required placeholder="ananya@example.in" class="w-full rounded-md bg-surface border border-outline-variant px-gutter-md py-gutter-sm text-on-surface placeholder:text-on-surface-variant font-body text-body-md focus:border-secondary focus:ring-1 focus:ring-secondary">
+              </div>
+
+              <div class="flex flex-col gap-gutter-xs">
+                <label for="guest-notes" class="font-label text-label-md text-on-surface">Special Requests or Occasion (Optional)</label>
+                <textarea id="guest-notes" rows="2" placeholder="Celebrating a Christmas get-together, high chair needed, or surprise pastry candle..." class="w-full rounded-md bg-surface border border-outline-variant px-gutter-md py-gutter-sm text-on-surface placeholder:text-on-surface-variant font-body text-body-sm focus:border-secondary focus:ring-1 focus:ring-secondary"></textarea>
+              </div>
+            </div>
+
+            <button type="submit" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full bg-primary text-on-primary hover:bg-secondary font-label text-label-lg transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-body-lg" aria-hidden="true">event_available</span>
+              <span>Confirm Table Reservation</span>
+            </button>
+          </form>
+
+          <!-- Inline Confirmation Ticket (Shown on Submit) -->
+          <div id="booking-confirmation" class="hidden bg-surface-container rounded-lg border-2 border-dashed border-secondary p-gutter-xl flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span class="px-gutter-sm py-0.5 rounded-full bg-tertiary text-on-tertiary font-label text-label-sm uppercase">Confirmed</span>
+              <span class="font-label text-label-md text-secondary tabular-nums">Ref #LWB-1220</span>
+            </div>
+            <h3 class="font-headline text-headline-md text-on-surface">Your winter table is saved!</h3>
+            <p id="confirm-details" class="font-body text-body-md text-on-surface-variant">
+              Window Nook · 2 Guests · 2026-12-20 at 6:30 PM. We’ve sent your confirmation ticket by email.
+            </p>
+          </div>
+        </div>
+
+        <!-- Right: Cozy Preview, Live Summary & House Notes -->
+        <aside class="lg:col-span-5 flex flex-col gap-gutter-lg">
+
+          <!-- Cozy Window Photo -->
+          <figure class="bg-surface-container-low rounded-lg border-2 border-dashed border-outline p-gutter-md flex flex-col gap-gutter-sm">
+            <div class="overflow-hidden rounded-md">
+              <img src="__STITCH_ASSET__/19394ca9534c.jpg" alt="Warm window table with coffee and pastries looking out at winter fairy lights" class="w-full h-64 object-cover" data-stitch-original-src="916c1c9264dbdeb6===../../images/cozy_window_seat.jpg">
+            </div>
+            <figcaption class="flex items-center justify-between gap-gutter-sm px-1">
+              <span class="font-script text-script-md text-secondary">Candlelight hours start at 5:30 PM</span>
+              <span class="font-label text-label-sm text-on-surface-variant uppercase">14 Pinewood Lane</span>
+            </figcaption>
+          </figure>
+
+          <!-- Live Reservation Summary -->
+          <div class="bg-surface-container rounded-lg border border-outline-variant p-gutter-xl flex flex-col gap-gutter-md">
+            <div>
+              <span class="font-script text-script-md text-secondary block">Your table at a glance</span>
+              <h2 class="font-headline text-headline-sm text-on-surface">Reservation Summary</h2>
+            </div>
+
+            <dl class="divide-y divide-dashed divide-outline">
+              <div class="py-gutter-sm flex items-baseline justify-between gap-gutter-md">
+                <dt class="font-body text-body-md text-on-surface-variant">Seating Area</dt>
+                <dd id="sum-seat" class="font-title text-title-md text-on-surface">Window Nook</dd>
+              </div>
+              <div class="py-gutter-sm flex items-baseline justify-between gap-gutter-md">
+                <dt class="font-body text-body-md text-on-surface-variant">Date</dt>
+                <dd id="sum-date" class="font-title text-title-md text-on-surface tabular-nums">2026-12-20</dd>
+              </div>
+              <div class="py-gutter-sm flex items-baseline justify-between gap-gutter-md">
+                <dt class="font-body text-body-md text-on-surface-variant">Time</dt>
+                <dd id="sum-time" class="font-title text-title-md text-secondary tabular-nums">6:30 PM</dd>
+              </div>
+              <div class="py-gutter-sm flex items-baseline justify-between gap-gutter-md">
+                <dt class="font-body text-body-md text-on-surface-variant">Party Size</dt>
+                <dd id="sum-guests" class="font-title text-title-md text-on-surface tabular-nums">2 Guests</dd>
+              </div>
+            </dl>
+          </div>
+
+          <!-- Good to Know -->
+          <div class="bg-surface-container-low rounded-lg border border-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+            <h3 class="font-title text-title-lg text-on-surface">Good to Know</h3>
+            <ul class="flex flex-col gap-gutter-xs font-body text-body-sm text-on-surface-variant">
+              <li class="flex items-start gap-gutter-xs">
+                <span class="material-symbols-outlined text-body-md text-secondary shrink-0 mt-0.5" aria-hidden="true">schedule</span>
+                <span>We hold reserved tables for 15 minutes past your booking time.</span>
+              </li>
+              <li class="flex items-start gap-gutter-xs">
+                <span class="material-symbols-outlined text-body-md text-secondary shrink-0 mt-0.5" aria-hidden="true">local_cafe</span>
+                <span>Complimentary spiced apple cider welcome for parties of 4 or more.</span>
+              </li>
+              <li class="flex items-start gap-gutter-xs">
+                <span class="material-symbols-outlined text-body-md text-secondary shrink-0 mt-0.5" aria-hidden="true">bakery_dining</span>
+                <span>Walk-ins are always welcome at our front pastry counter.</span>
+              </li>
+            </ul>
+          </div>
+
+        </aside>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 5. FOOTER (Shared Shell) -->
+  <footer class="bg-secondary text-on-secondary">
+    <div class="max-w-7xl mx-auto px-gutter-lg py-section">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-xl pb-gutter-xl border-b border-strawberry-milk/30">
+        <div class="md:col-span-5 flex flex-col gap-gutter-sm">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="w-9 h-9 rounded-full bg-surface-container-low flex items-center justify-center shrink-0" aria-hidden="true">
+              <svg class="w-5 h-5 text-secondary" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M6 15L16 7L26 15"></path>
+                <path d="M9 14V25H23V14"></path>
+                <path d="M13.5 25V20C13.5 18.6 14.6 17.5 16 17.5C17.4 17.5 18.5 18.6 18.5 20V25"></path>
+              </svg>
+            </span>
+            <span class="font-display text-headline-sm text-on-secondary">The Little Winter Bakehouse</span>
+          </div>
+          <p class="font-script text-script-md text-blush-pink">“A little warmth in every cup.”</p>
+          <p class="font-body text-body-sm text-on-secondary max-w-sm">
+            A Christmas storybook bakery and neighbourhood café serving freshly baked pastries, festive drinks, and warm hospitality.
+          </p>
+        </div>
+
+        <div class="md:col-span-3 flex flex-col gap-gutter-sm">
+          <h3 class="font-label text-label-md uppercase tracking-widest text-blush-pink">Explore</h3>
+          <ul class="flex flex-col gap-gutter-xs font-body text-body-sm text-on-secondary">
+            <li><a href="../home/HomeDesktop.html" class="hover:text-blush-pink transition-colors">Home</a></li>
+            <li><a href="../menu/MenuDesktop.html" class="hover:text-blush-pink transition-colors">Our Menu</a></li>
+            <li><a href="../home/HomeDesktop.html#story" class="hover:text-blush-pink transition-colors">Our Story</a></li>
+            <li><a href="../home/HomeDesktop.html#gallery" class="hover:text-blush-pink transition-colors">Gallery</a></li>
+            <li><a href="#top" class="hover:text-blush-pink transition-colors">Reservations</a></li>
+            <li><a href="../visit/VisitUs.html" class="hover:text-blush-pink transition-colors">Visit Us</a></li>
+          </ul>
+        </div>
+
+        <div class="md:col-span-4 flex flex-col gap-gutter-sm">
+          <h3 class="font-label text-label-md uppercase tracking-widest text-blush-pink">Contact &amp; Social</h3>
+          <p class="font-body text-body-sm text-on-secondary">14 Pinewood Lane, Bandra West, Mumbai 400050</p>
+          <p class="font-body text-body-sm text-on-secondary tabular-nums">+91 22 2640 8194 · hello@littlewinterbakehouse.in</p>
+          <div class="flex items-center gap-gutter-md pt-gutter-xs font-label text-label-md">
+            <a href="#top" class="hover:text-blush-pink transition-colors">Instagram</a>
+            <a href="#top" class="hover:text-blush-pink transition-colors">Pinterest</a>
+            <a href="#top" class="hover:text-blush-pink transition-colors">Winter Journal</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="pt-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-sm font-body text-body-sm text-on-secondary">
+        <p>© 2026 The Little Winter Bakehouse. All rights reserved.</p>
+        <p class="font-script text-script-md text-blush-pink">Baked with love this Christmas</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var selectedSeat = 'Window Nook';
+      var selectedGuests = '2 Guests';
+      var selectedTime = '6:30 PM';
+      var dateInput = document.getElementById('res-date');
+
+      var sumSeat = document.getElementById('sum-seat');
+      var sumDate = document.getElementById('sum-date');
+      var sumTime = document.getElementById('sum-time');
+      var sumGuests = document.getElementById('sum-guests');
+
+      function updateSummary() {
+        if (sumSeat) sumSeat.textContent = selectedSeat;
+        if (sumDate && dateInput) sumDate.textContent = dateInput.value || '2026-12-20';
+        if (sumTime) sumTime.textContent = selectedTime;
+        if (sumGuests) sumGuests.textContent = selectedGuests;
+      }
+
+      document.querySelectorAll('.seat-card').forEach(function (card) {
+        card.addEventListener('click', function () {
+          selectedSeat = card.getAttribute('data-seat');
+          document.querySelectorAll('.seat-card').forEach(function (c) {
+            c.classList.remove('border-2', 'border-primary', 'bg-surface-container');
+            c.classList.add('border', 'border-outline-variant', 'bg-surface');
+          });
+          card.classList.remove('border', 'border-outline-variant', 'bg-surface');
+          card.classList.add('border-2', 'border-primary', 'bg-surface-container');
+          updateSummary();
+        });
+      });
+
+      document.querySelectorAll('.guest-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          selectedGuests = btn.getAttribute('data-guests');
+          document.querySelectorAll('.guest-btn').forEach(function (b) {
+            b.classList.remove('bg-primary', 'text-on-primary');
+            b.classList.add('bg-surface', 'border', 'border-outline-variant', 'text-on-surface');
+          });
+          btn.classList.remove('bg-surface', 'border', 'border-outline-variant', 'text-on-surface');
+          btn.classList.add('bg-primary', 'text-on-primary');
+          updateSummary();
+        });
+      });
+
+      document.querySelectorAll('.time-slot').forEach(function (slot) {
+        slot.addEventListener('click', function () {
+          selectedTime = slot.getAttribute('data-time');
+          document.querySelectorAll('.time-slot').forEach(function (s) {
+            s.classList.remove('bg-primary', 'text-on-primary');
+            s.classList.add('bg-surface', 'border', 'border-outline-variant', 'text-on-surface');
+          });
+          slot.classList.remove('bg-surface', 'border', 'border-outline-variant', 'text-on-surface');
+          slot.classList.add('bg-primary', 'text-on-primary');
+          updateSummary();
+        });
+      });
+
+      if (dateInput) dateInput.addEventListener('change', updateSummary);
+
+      var form = document.getElementById('reservation-form');
+      var confirmation = document.getElementById('booking-confirmation');
+      var confirmDetails = document.getElementById('confirm-details');
+      if (form && confirmation) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          var d = dateInput ? dateInput.value : '2026-12-20';
+          if (confirmDetails) {
+            confirmDetails.textContent = selectedSeat + ' · ' + selectedGuests + ' · ' + d + ' at ' + selectedTime + '. We’ve sent your confirmation ticket by email.';
+          }
+          confirmation.classList.remove('hidden');
+          confirmation.classList.add('flex');
+        });
+      }
+
+      var musicBtn = document.getElementById('music-toggle');
+      var musicLabel = document.getElementById('music-label');
+      if (musicBtn && musicLabel) {
+        musicBtn.addEventListener('click', function () {
+          var isOn = musicBtn.getAttribute('aria-pressed') === 'true';
+          musicBtn.setAttribute('aria-pressed', String(!isOn));
+          musicLabel.textContent = isOn ? 'Chimes Off' : 'Chimes On';
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

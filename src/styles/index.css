@@ -1,0 +1,71 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #FFF6E9;
+    color: #5C1B28;
+  }
+
+  body {
+    font-family: 'Nunito Sans', sans-serif;
+    background-color: #FFF6E9;
+    color: #5C1B28;
+  }
+}
+
+@keyframes snow-drift {
+  0% {
+    transform: translate3d(0, -10px, 0);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.75;
+  }
+  80% {
+    opacity: 0.6;
+  }
+  100% {
+    transform: translate3d(16px, 380px, 0);
+    opacity: 0;
+  }
+}
+
+.snow-flake {
+  animation: snow-drift 11s linear infinite;
+  will-change: transform, opacity;
+}
+
+@keyframes badge-pop {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.22);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.bag-pop {
+  animation: badge-pop 280ms ease-out;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .snow-flake {
+    animation: none;
+    opacity: 0.35;
+  }
+}

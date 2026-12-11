@@ -1,0 +1,964 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Little Winter Bakehouse — A little warmth in every cup.</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="e44d5348cb580e16===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'cherry-red': '#C94B59',
+        'cranberry': '#A9364B',
+        'strawberry-milk': '#F3C5CA',
+        'blush-pink': '#F8DFDF',
+        'vanilla-cream': '#FFF6E9',
+        'soft-sage': '#A9B99C',
+        'warm-white': '#FFFCF8',
+        'primary': '#C94B59',
+        'on-primary': '#FFFEFE',
+        'secondary': '#A9364B',
+        'on-secondary': '#FFFCF8',
+        'tertiary': '#A9B99C',
+        'on-tertiary': '#283321',
+        'accent': '#A9364B',
+        'on-accent': '#FFFCF8',
+        'surface': '#FFF6E9',
+        'surface-container-low': '#FFFCF8',
+        'surface-container': '#F8DFDF',
+        'surface-container-high': '#F3C5CA',
+        'on-surface': '#5C1B28',
+        'on-surface-variant': '#6D3E47',
+        'outline': '#8F646C',
+        'outline-variant': '#E8CBD0',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'none': '0px',
+        'xs': '4px',
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'section-lg': '96px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Fraunces"', 'sans-serif'],
+        'headline': ['"Fraunces"', 'sans-serif'],
+        'title': ['"Fraunces"', 'sans-serif'],
+        'body': ['"Nunito Sans"', 'sans-serif'],
+        'label': ['"Nunito Sans"', 'sans-serif'],
+        'script': ['"Caveat"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '70px', letterSpacing: '-1px', fontWeight: '600' }],
+        'display-lg-mobile': ['34px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-md': ['48px', { lineHeight: '54px', letterSpacing: '-0.75px', fontWeight: '600' }],
+        'display-md-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.8px', fontWeight: '700' }],
+        'script-lg': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'script-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '200ms',
+        'image-hover': '400ms',
+        'surface-enter': '300ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'image-hover': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'image-hover': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&amp;family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&amp;family=Nunito+Sans:ital,opsz,wght@0,6..12,400;0,6..12,600;0,6..12,700;1,6..12,400&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+
+    @keyframes snow-drift {
+      0% {
+        transform: translate3d(0, -10px, 0);
+        opacity: 0;
+      }
+      20% {
+        opacity: 0.75;
+      }
+      80% {
+        opacity: 0.6;
+      }
+      100% {
+        transform: translate3d(16px, 380px, 0);
+        opacity: 0;
+      }
+    }
+
+    .snow-flake {
+      animation: snow-drift 11s linear infinite;
+      will-change: transform, opacity;
+    }
+
+    @keyframes badge-pop {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.22); }
+      100% { transform: scale(1); }
+    }
+
+    .bag-pop {
+      animation: badge-pop 280ms ease-out;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .snow-flake {
+        animation: none;
+        opacity: 0.35;
+      }
+    }
+  </style>
+</head>
+<body class="min-h-screen bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+
+  <!-- 1. ANNOUNCEMENT BAR -->
+  <div class="bg-secondary text-on-secondary border-b border-outline-variant">
+    <div class="max-w-7xl mx-auto px-gutter-lg py-gutter-sm flex items-center justify-center gap-gutter-sm text-center">
+      <!-- Hand-drawn 4-point star SVG -->
+      <svg class="w-3.5 h-3.5 text-strawberry-milk shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M12 1L14.3 9.7L23 12L14.3 14.3L12 23L9.7 14.3L1 12L9.7 9.7L12 1Z"></path>
+      </svg>
+      <p class="font-label text-label-md uppercase tracking-widest">
+        The Christmas collection has arrived!
+      </p>
+      <svg class="w-3.5 h-3.5 text-strawberry-milk shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M12 1L14.3 9.7L23 12L14.3 14.3L12 23L9.7 14.3L1 12L9.7 9.7L12 1Z"></path>
+      </svg>
+    </div>
+  </div>
+
+  <!-- 2. STICKY NAVIGATION -->
+  <header class="sticky top-0 z-40 bg-surface border-b border-outline-variant">
+    <div class="max-w-7xl mx-auto px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-lg">
+      <!-- Illustrated Bakery Logo -->
+      <a href="#top" class="flex items-center gap-gutter-sm min-w-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-secondary rounded-sm">
+        <span class="w-10 h-10 rounded-full bg-surface-container border border-outline-variant flex items-center justify-center shrink-0" aria-hidden="true">
+          <!-- Cute illustrated bakery roof & steaming cup SVG -->
+          <svg class="w-6 h-6 text-secondary" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 15L16 7L26 15"></path>
+            <path d="M9 14V25H23V14"></path>
+            <path d="M13.5 25V20C13.5 18.6 14.6 17.5 16 17.5C17.4 17.5 18.5 18.6 18.5 20V25"></path>
+            <path d="M16 4L16.7 5.5L18.2 6.2L16.7 6.9L16 8.4L15.3 6.9L13.8 6.2L15.3 5.5L16 4Z" fill="currentColor" stroke="none"></path>
+          </svg>
+        </span>
+        <span class="font-display text-title-md md:text-title-lg text-on-surface tracking-tight leading-tight">
+          The Little Winter Bakehouse
+        </span>
+      </a>
+
+      <!-- Primary Navigation Links -->
+      <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-gutter-lg">
+        <a href="#top" class="font-label text-label-lg text-secondary border-b-2 border-primary pb-0.5">Home</a>
+        <a href="#menu" class="font-label text-label-lg text-on-surface-variant hover:text-secondary transition-colors duration-state-change">Our Menu</a>
+        <a href="#story" class="font-label text-label-lg text-on-surface-variant hover:text-secondary transition-colors duration-state-change">Our Story</a>
+        <a href="#gallery" class="font-label text-label-lg text-on-surface-variant hover:text-secondary transition-colors duration-state-change">Gallery</a>
+        <a href="#reservations" class="font-label text-label-lg text-on-surface-variant hover:text-secondary transition-colors duration-state-change">Reservations</a>
+        <a href="#visit" class="font-label text-label-lg text-on-surface-variant hover:text-secondary transition-colors duration-state-change">Visit Us</a>
+      </nav>
+
+      <!-- Right Actions: Music Toggle + Shopping Bag Counter -->
+      <div class="flex items-center gap-gutter-sm shrink-0">
+        <button id="music-toggle" type="button" aria-pressed="false" aria-label="Toggle winter café music" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full border border-outline-variant bg-surface-container-low text-on-surface hover:bg-surface-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-secondary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-body-md text-secondary" aria-hidden="true">music_note</span>
+          <span id="music-label" class="hidden sm:inline font-label text-label-md text-on-surface">Chimes Off</span>
+        </button>
+
+        <div class="relative inline-flex items-center">
+          <button id="bag-button" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Shopping bag with 2 items" class="inline-flex items-center justify-center w-10 h-10 rounded-full border border-outline-variant bg-surface-container-low text-on-surface hover:border-secondary hover:bg-surface-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-secondary transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-body-lg" aria-hidden="true">shopping_bag</span>
+          </button>
+          <span id="bag-counter" data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" aria-hidden="true" class="absolute -top-1 -right-1 inline-flex items-center justify-center min-w-[20px] h-5 px-gutter-xs rounded-full bg-secondary text-on-secondary tabular-nums pointer-events-none">
+            <span id="bag-count-text" class="font-label text-label-md leading-none" data-design-text-token="label-md">2</span>
+          </span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- 3. STORYBOOK HERO SECTION -->
+    <section class="relative bg-surface-container overflow-hidden">
+      <!-- Subtle Snowfall Layer -->
+      <div class="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
+        <span class="snow-flake absolute top-4 left-[8%] w-2 h-2 rounded-full bg-surface-container-low/80" style="animation-delay: 0s;"></span>
+        <span class="snow-flake absolute top-8 left-[24%] w-1.5 h-1.5 rounded-full bg-surface-container-low/70" style="animation-delay: 2.5s;"></span>
+        <span class="snow-flake absolute top-2 left-[48%] w-2 h-2 rounded-full bg-surface-container-low/80" style="animation-delay: 4.8s;"></span>
+        <span class="snow-flake absolute top-6 left-[72%] w-1.5 h-1.5 rounded-full bg-surface-container-low/75" style="animation-delay: 1.6s;"></span>
+        <span class="snow-flake absolute top-10 left-[91%] w-2 h-2 rounded-full bg-surface-container-low/70" style="animation-delay: 6.2s;"></span>
+      </div>
+
+      <div class="relative max-w-7xl mx-auto px-gutter-lg py-section lg:py-section-lg">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+
+          <!-- Left Storybook Copy & CTAs -->
+          <div class="lg:col-span-5 flex flex-col gap-gutter-lg">
+            <div class="inline-flex items-center gap-gutter-sm">
+              <!-- Vintage Postage Stamp Badge -->
+              <span class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-surface-container-low border border-outline-variant text-secondary">
+                <svg class="w-3.5 h-3.5 text-primary shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2L14.4 8.6L21 9.2L16 13.8L17.6 20.5L12 17L6.4 20.5L8 13.8L3 9.2L9.6 8.6L12 2Z"></path>
+                </svg>
+                <span class="font-label text-label-md uppercase tracking-wider">Christmas Bakery &amp; Café</span>
+              </span>
+            </div>
+
+            <h1 class="font-display text-display-lg text-on-surface text-balance">
+              A little warmth in every cup.
+            </h1>
+
+            <p class="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty">
+              Freshly baked happiness, served warm this winter. Step inside our snow-dusted neighbourhood bakery for spiced lattes, butter-flaky pastries, and cozy December magic.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+              <a href="#menu" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center px-gutter-lg py-gutter-md rounded-full bg-primary text-on-primary border border-primary hover:bg-secondary hover:border-secondary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-secondary transition-colors duration-state-change ease-state-change">
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">Explore the Menu</span>
+              </a>
+
+              <a href="#story" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center px-gutter-lg py-gutter-md rounded-full bg-surface-container-low text-on-surface border border-secondary hover:bg-surface-container-high focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-secondary transition-colors duration-state-change ease-state-change">
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">Discover Our Story</span>
+              </a>
+            </div>
+
+            <!-- Handwritten Note + Candy Cane Illustration -->
+            <div class="flex items-center gap-gutter-sm pt-gutter-xs">
+              <svg class="w-6 h-6 text-primary shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M16 7C16 4.8 14.2 3 12 3C9.8 3 8 4.8 8 7V19C8 20.1 8.9 21 10 21C11.1 21 12 20.1 12 19V7"></path>
+              </svg>
+              <span class="font-script text-script-md text-secondary">
+                Fresh cinnamon rolls out of the oven every morning at 8:00 am
+              </span>
+            </div>
+          </div>
+
+          <!-- Right Storybook Illustrated Bakery Scene -->
+          <div class="lg:col-span-7 relative">
+            <div class="bg-surface-container-low p-gutter-md rounded-lg border border-outline-variant shadow-sm">
+              <div class="relative overflow-hidden rounded-md">
+                <img src="__STITCH_ASSET__/96ce2c8bf248.jpg" alt="Whimsical storybook illustration of The Little Winter Bakehouse storefront glowing with fairy lights in gentle winter snow" class="w-full aspect-[16/10] object-cover" data-stitch-original-src="7223ab0fa0d2716c===../../images/storybook_hero_bakery.jpg">
+              </div>
+              <div class="pt-gutter-md px-gutter-sm flex flex-wrap items-center justify-between gap-gutter-sm">
+                <span class="font-script text-script-md text-secondary">
+                  14 Pinewood Lane · Glowing till 9:00 pm
+                </span>
+                <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-tertiary text-on-tertiary">
+                  <span class="font-label text-label-sm uppercase">Holiday Menu Live</span>
+                </span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Wavy Icing-Inspired Section Divider -->
+      <div class="w-full overflow-hidden leading-none pointer-events-none" aria-hidden="true">
+        <svg class="w-full h-8 text-surface" viewBox="0 0 1440 48" preserveAspectRatio="none" fill="currentColor">
+          <path d="M0,24 C80,48 160,0 240,24 C320,48 400,0 480,24 C560,48 640,0 720,24 C800,48 880,0 960,24 C1040,48 1120,0 1200,24 C1280,48 1360,0 1440,24 L1440,48 L0,48 Z"></path>
+        </svg>
+      </div>
+    </section>
+
+    <!-- 4. CHRISTMAS SPECIALS -->
+    <section id="specials" class="py-section bg-surface">
+      <div class="max-w-7xl mx-auto px-gutter-lg">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-gutter-xl">
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="inline-flex items-center gap-gutter-xs">
+              <!-- Hand-drawn Gingerbread Man Icon -->
+              <svg class="w-5 h-5 text-primary shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="6" r="3"></circle>
+                <path d="M7 11H17L15 15L17 21H13.5L12 17L10.5 21H7L9 15L7 11Z"></path>
+              </svg>
+              <span class="font-label text-label-md uppercase tracking-widest text-secondary">Holiday Bakehouse</span>
+            </div>
+            <h2 class="font-display text-display-md text-on-surface">Christmas Specials</h2>
+          </div>
+          <p class="font-script text-script-lg text-secondary">
+            Handcrafted in cosy winter batches
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+
+          <!-- Special 1: Gingerbread Cookie Latte -->
+          <article class="bg-surface-container rounded-md border border-outline-variant p-gutter-md flex flex-col justify-between gap-gutter-md hover:border-secondary transition-colors duration-state-change">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between gap-gutter-xs">
+                <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-secondary text-on-secondary">
+                  <span class="font-label text-label-sm uppercase">Bestseller</span>
+                </span>
+                <span class="font-label text-label-sm text-on-surface-variant">Veg</span>
+              </div>
+              <div class="overflow-hidden rounded-sm">
+                <img src="__STITCH_ASSET__/7966cbcb2173.jpg" alt="Gingerbread Cookie Latte in a stoneware mug with spiced star cookie" class="w-full aspect-square object-cover hover:scale-105 transition-transform duration-image-hover ease-image-hover" data-stitch-original-src="772c20b4b0d8e7cd===../../images/special_gingerbread_latte.jpg">
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-title text-title-lg text-on-surface">Gingerbread Cookie Latte</h3>
+                <p class="font-body text-body-sm text-on-surface-variant text-pretty">
+                  Velvety espresso steamed with house molasses-ginger syrup, nutmeg foam, and a spiced star cookie.
+                </p>
+              </div>
+            </div>
+            <div class="pt-gutter-sm border-t border-outline-variant flex items-center justify-between gap-gutter-sm">
+              <span class="font-title text-title-lg text-on-surface tabular-nums">₹320</span>
+              <button type="button" class="add-to-bag-btn inline-flex items-center justify-center px-gutter-md py-gutter-xs rounded-full bg-primary text-on-primary hover:bg-secondary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-secondary transition-colors duration-state-change">
+                <span class="font-label text-label-md">Add to Bag</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Special 2: Peppermint Hot Chocolate -->
+          <article class="bg-surface-container-low rounded-md border border-outline-variant p-gutter-md flex flex-col justify-between gap-gutter-md hover:border-secondary transition-colors duration-state-change">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between gap-gutter-xs">
+                <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-tertiary text-on-tertiary">
+                  <span class="font-label text-label-sm uppercase">Winter Ribbon</span>
+                </span>
+                <span class="font-label text-label-sm text-on-surface-variant">Eggless</span>
+              </div>
+              <div class="overflow-hidden rounded-sm">
+                <img src="__STITCH_ASSET__/2f1735c96812.jpg" alt="Peppermint Hot Chocolate topped with whipped cream and candy cane bark" class="w-full aspect-square object-cover hover:scale-105 transition-transform duration-image-hover ease-image-hover" data-stitch-original-src="d186a8d0dc12e50a===../../images/special_peppermint_cocoa.jpg">
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-title text-title-lg text-on-surface">Peppermint Hot Chocolate</h3>
+                <p class="font-body text-body-sm text-on-surface-variant text-balance">
+                  Single-origin cocoa melted into warm milk with garden mint cream and crushed candy cane.
+                </p>
+              </div>
+            </div>
+            <div class="pt-gutter-sm border-t border-outline-variant flex items-center justify-between gap-gutter-sm">
+              <span class="font-title text-title-lg text-on-surface tabular-nums">₹295</span>
+              <button type="button" class="add-to-bag-btn inline-flex items-center justify-center px-gutter-md py-gutter-xs rounded-full bg-primary text-on-primary hover:bg-secondary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-secondary transition-colors duration-state-change">
+                <span class="font-label text-label-md">Add to Bag</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Special 3: Cinnamon Roll with Vanilla Glaze -->
+          <article class="bg-surface-container-high rounded-md border border-outline-variant p-gutter-md flex flex-col justify-between gap-gutter-md hover:border-secondary transition-colors duration-state-change">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between gap-gutter-xs">
+                <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-secondary text-on-secondary">
+                  <span class="font-label text-label-sm uppercase">Warm Oven</span>
+                </span>
+                <span class="font-label text-label-sm text-on-surface-variant">Eggless</span>
+              </div>
+              <div class="overflow-hidden rounded-sm">
+                <img src="__STITCH_ASSET__/a088673a5bd9.jpg" alt="Warm Cinnamon Roll drizzled with thick vanilla bean glaze" class="w-full aspect-square object-cover hover:scale-105 transition-transform duration-image-hover ease-image-hover" data-stitch-original-src="e0bb1bedff39b12c===../../images/special_cinnamon_roll.jpg">
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-title text-title-lg text-on-surface">Cinnamon Roll with Vanilla Glaze</h3>
+                <p class="font-body text-body-sm text-on-surface-variant text-pretty">
+                  Pillow-soft brioche swirled with Ceylon cinnamon and brown butter, finished in vanilla bean icing.
+                </p>
+              </div>
+            </div>
+            <div class="pt-gutter-sm border-t border-outline-variant flex items-center justify-between gap-gutter-sm">
+              <span class="font-title text-title-lg text-on-surface tabular-nums">₹260</span>
+              <button type="button" class="add-to-bag-btn inline-flex items-center justify-center px-gutter-md py-gutter-xs rounded-full bg-primary text-on-primary hover:bg-secondary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-secondary transition-colors duration-state-change">
+                <span class="font-label text-label-md">Add to Bag</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Special 4: Christmas Berry Danish -->
+          <article class="bg-surface-container-low rounded-md border border-outline-variant p-gutter-md flex flex-col justify-between gap-gutter-md hover:border-secondary transition-colors duration-state-change">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between gap-gutter-xs">
+                <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-tertiary text-on-tertiary">
+                  <span class="font-label text-label-sm uppercase">Limited Batch</span>
+                </span>
+                <span class="font-label text-label-sm text-on-surface-variant">Veg</span>
+              </div>
+              <div class="overflow-hidden rounded-sm">
+                <img src="__STITCH_ASSET__/2d7df4abf900.jpg" alt="Flaky laminated Christmas Berry Danish filled with cranberry and blackberry compote" class="w-full aspect-square object-cover hover:scale-105 transition-transform duration-image-hover ease-image-hover" data-stitch-original-src="d5c8e10a2d027d58===../../images/special_berry_danish.jpg">
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-title text-title-lg text-on-surface">Christmas Berry Danish</h3>
+                <p class="font-body text-body-sm text-on-surface-variant text-pretty">
+                  Crisp laminated pastry cradling spiced cranberry-blackberry compote and sugared rosemary.
+                </p>
+              </div>
+            </div>
+            <div class="pt-gutter-sm border-t border-outline-variant flex items-center justify-between gap-gutter-sm">
+              <span class="font-title text-title-lg text-on-surface tabular-nums">₹285</span>
+              <button type="button" class="add-to-bag-btn inline-flex items-center justify-center px-gutter-md py-gutter-xs rounded-full bg-primary text-on-primary hover:bg-secondary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-secondary transition-colors duration-state-change">
+                <span class="font-label text-label-md">Add to Bag</span>
+              </button>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. MENU CATEGORY SHOWCASE -->
+    <section id="menu" class="py-section bg-surface-container border-y border-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-lg">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-gutter-xl">
+          <div>
+            <span class="font-label text-label-md uppercase tracking-widest text-secondary block mb-gutter-xs">Daily Counter</span>
+            <h2 class="font-display text-display-md text-on-surface">Explore Our Menu</h2>
+          </div>
+
+          <!-- Interactive Category Tabs -->
+          <div role="tablist" aria-label="Menu categories" class="flex flex-wrap items-center gap-gutter-sm">
+            <button type="button" role="tab" aria-selected="true" data-menu-tab="coffee" class="menu-tab-btn px-gutter-md py-gutter-xs rounded-full bg-primary text-on-primary font-label text-label-lg transition-colors duration-state-change">
+              Coffee &amp; Warm Sips
+            </button>
+            <button type="button" role="tab" aria-selected="false" data-menu-tab="oven" class="menu-tab-btn px-gutter-md py-gutter-xs rounded-full bg-surface-container-low text-on-surface border border-outline-variant hover:border-secondary font-label text-label-lg transition-colors duration-state-change">
+              Fresh from the Oven
+            </button>
+            <button type="button" role="tab" aria-selected="false" data-menu-tab="shakes" class="menu-tab-btn px-gutter-md py-gutter-xs rounded-full bg-surface-container-low text-on-surface border border-outline-variant hover:border-secondary font-label text-label-lg transition-colors duration-state-change">
+              Shakes &amp; Sweet Things
+            </button>
+          </div>
+        </div>
+
+        <!-- Panel 1: Coffee & Warm Sips -->
+        <div id="panel-coffee" role="tabpanel" class="menu-panel grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center bg-surface-container-low rounded-lg border border-outline-variant p-gutter-lg">
+          <div class="lg:col-span-6">
+            <img src="__STITCH_ASSET__/6230355b33fe.jpg" alt="Specialty pour-over coffee brewing beside a steaming ceramic cup" class="w-full aspect-[4/3] object-cover rounded-md" data-stitch-original-src="5f58eca9d60ad617===../../images/category_coffee_brews.jpg">
+          </div>
+          <div class="lg:col-span-6 flex flex-col gap-gutter-md">
+            <div>
+              <span class="font-script text-script-lg text-secondary">Steaming mugs for chilly evenings</span>
+              <h3 class="font-headline text-headline-lg text-on-surface mt-1">Coffee &amp; Warm Sips</h3>
+              <p class="font-body text-body-md text-on-surface-variant mt-gutter-xs max-w-prose">
+                Small-batch winter roasts, house-steeped spice syrups, and velvety hot chocolates whisked to order.
+              </p>
+            </div>
+            <ul class="divide-y divide-outline-variant border-y border-outline-variant">
+              <li class="py-gutter-sm flex items-center justify-between gap-gutter-md">
+                <div>
+                  <span class="font-title text-title-md text-on-surface block">Cardamom Oat Cortado</span>
+                  <span class="font-body text-body-sm text-on-surface-variant">Freshly cracked green cardamom &amp; oat milk</span>
+                </div>
+                <span class="font-title text-title-lg text-on-surface tabular-nums">₹240</span>
+              </li>
+              <li class="py-gutter-sm flex items-center justify-between gap-gutter-md">
+                <div>
+                  <span class="font-title text-title-md text-on-surface block">Winter Solstice Pour-Over</span>
+                  <span class="font-body text-body-sm text-on-surface-variant">Single-estate washed roast with fig &amp; cocoa notes</span>
+                </div>
+                <span class="font-title text-title-lg text-on-surface tabular-nums">₹220</span>
+              </li>
+              <li class="py-gutter-sm flex items-center justify-between gap-gutter-md">
+                <div>
+                  <span class="font-title text-title-md text-on-surface block">Spiced Maple Cappuccino</span>
+                  <span class="font-body text-body-sm text-on-surface-variant">Double espresso, amber maple &amp; cinnamon dust</span>
+                </div>
+                <span class="font-title text-title-lg text-on-surface tabular-nums">₹265</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Panel 2: Fresh from the Oven -->
+        <div id="panel-oven" role="tabpanel" class="menu-panel hidden grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center bg-surface-container-low rounded-lg border border-outline-variant p-gutter-lg">
+          <div class="lg:col-span-6">
+            <img src="__STITCH_ASSET__/f11d52caf4c9.jpg" alt="Freshly baked butter croissants, brioche knots, and sourdough loaves on parchment" class="w-full aspect-[4/3] object-cover rounded-md" data-stitch-original-src="b5c14f39ee749d76===../../images/category_freshly_baked.jpg">
+          </div>
+          <div class="lg:col-span-6 flex flex-col gap-gutter-md">
+            <div>
+              <span class="font-script text-script-lg text-secondary">Pulled warm from the stone deck</span>
+              <h3 class="font-headline text-headline-lg text-on-surface mt-1">Fresh from the Oven</h3>
+              <p class="font-body text-body-md text-on-surface-variant mt-gutter-xs max-w-prose">
+                Laminated French butter croissants, braided cardamom knots, and festive fruit danishes baked before dawn.
+              </p>
+            </div>
+            <ul class="divide-y divide-outline-variant border-y border-outline-variant">
+              <li class="py-gutter-sm flex items-center justify-between gap-gutter-md">
+                <div>
+                  <span class="font-title text-title-md text-on-surface block">Cultured Butter Croissant</span>
+                  <span class="font-body text-body-sm text-on-surface-variant">Honeycomb crumb with crisp golden layers</span>
+                </div>
+                <span class="font-title text-title-lg text-on-surface tabular-nums">₹210</span>
+              </li>
+              <li class="py-gutter-sm flex items-center justify-between gap-gutter-md">
+                <div>
+                  <span class="font-title text-title-md text-on-surface block">Brown Butter Cardamom Knot</span>
+                  <span class="font-body text-body-sm text-on-surface-variant">Hand-twisted brioche &amp; pearl sugar</span>
+                </div>
+                <span class="font-title text-title-lg text-on-surface tabular-nums">₹235</span>
+              </li>
+              <li class="py-gutter-sm flex items-center justify-between gap-gutter-md">
+                <div>
+                  <span class="font-title text-title-md text-on-surface block">Strawberry Cream Puff</span>
+                  <span class="font-body text-body-sm text-on-surface-variant">Choux pastry piped with winter berry chantilly</span>
+                </div>
+                <span class="font-title text-title-lg text-on-surface tabular-nums">₹250</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Panel 3: Shakes & Sweet Things -->
+        <div id="panel-shakes" role="tabpanel" class="menu-panel hidden grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center bg-surface-container-low rounded-lg border border-outline-variant p-gutter-lg">
+          <div class="lg:col-span-6">
+            <img src="__STITCH_ASSET__/136bbcafd91d.jpg" alt="Thick creamy strawberry and chocolate milkshakes topped with whipped cream" class="w-full aspect-[4/3] object-cover rounded-md" data-stitch-original-src="6e58fe69dd92038e===../../images/category_creamy_shakes.jpg">
+          </div>
+          <div class="lg:col-span-6 flex flex-col gap-gutter-md">
+            <div>
+              <span class="font-script text-script-lg text-secondary">Spun with house gelato</span>
+              <h3 class="font-headline text-headline-lg text-on-surface mt-1">Shakes &amp; Sweet Things</h3>
+              <p class="font-body text-body-md text-on-surface-variant mt-gutter-xs max-w-prose">
+                Rich strawberry-milk and Belgian cocoa shakes spun with real gelato, paired with festive Christmas cookies.
+              </p>
+            </div>
+            <ul class="divide-y divide-outline-variant border-y border-outline-variant">
+              <li class="py-gutter-sm flex items-center justify-between gap-gutter-md">
+                <div>
+                  <span class="font-title text-title-md text-on-surface block">Strawberry Milkshake</span>
+                  <span class="font-body text-body-sm text-on-surface-variant">Mahabaleshwar berries &amp; vanilla bean custard</span>
+                </div>
+                <span class="font-title text-title-lg text-on-surface tabular-nums">₹310</span>
+              </li>
+              <li class="py-gutter-sm flex items-center justify-between gap-gutter-md">
+                <div>
+                  <span class="font-title text-title-md text-on-surface block">Belgian Dark Cocoa Malt</span>
+                  <span class="font-body text-body-sm text-on-surface-variant">Toasted malt, fudge swirl &amp; cocoa nibs</span>
+                </div>
+                <span class="font-title text-title-lg text-on-surface tabular-nums">₹330</span>
+              </li>
+              <li class="py-gutter-sm flex items-center justify-between gap-gutter-md">
+                <div>
+                  <span class="font-title text-title-md text-on-surface block">Christmas Cookie Box (6 pcs)</span>
+                  <span class="font-body text-body-sm text-on-surface-variant">Iced gingerbread, shortbread stars &amp; cranberry snaps</span>
+                </div>
+                <span class="font-title text-title-lg text-on-surface tabular-nums">₹540</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 6. OUR STORY SECTION -->
+    <section id="story" class="py-section bg-surface">
+      <div class="max-w-7xl mx-auto px-gutter-lg">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-6 relative">
+            <div class="bg-surface-container p-gutter-md rounded-lg border border-outline-variant">
+              <img src="__STITCH_ASSET__/200061fb73da.jpg" alt="Baker hands folding laminated pastry dough on a flour-dusted wooden table" class="w-full aspect-[4/3] object-cover rounded-md" data-stitch-original-src="dcc3b7d3fd5f90c3===../../images/story_baker_hands.jpg">
+            </div>
+          </div>
+
+          <div class="lg:col-span-6 flex flex-col gap-gutter-md">
+            <div class="inline-flex items-center gap-gutter-xs">
+              <svg class="w-5 h-5 text-primary shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 2L14.5 9H21L15.8 13.2L17.8 20L12 15.8L6.2 20L8.2 13.2L3 9H9.5L12 2Z"></path>
+              </svg>
+              <span class="font-label text-label-md uppercase tracking-widest text-secondary">Our Story</span>
+            </div>
+
+            <h2 class="font-display text-display-md text-on-surface text-balance">
+              Born from a love for slow December mornings.
+            </h2>
+
+            <p class="font-body text-body-md text-on-surface-variant max-w-prose text-pretty">
+              The Little Winter Bakehouse began as a tiny corner oven with pink-striped awnings, a brass espresso machine, and a handwritten chalkboard menu. Our founders wanted a place that felt like opening a beloved Christmas picture book.
+            </p>
+
+            <p class="font-body text-body-md text-on-surface-variant max-w-prose text-pretty">
+              Every morning at four, we laminate cultured butter into crisp pastry dough, pipe vanilla-bean icing onto warm cinnamon rolls, and steep whole cardamom and ginger for our winter lattes.
+            </p>
+
+            <div class="pt-gutter-xs flex items-center gap-gutter-md">
+              <span class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-surface-container border border-outline-variant font-script text-script-md text-secondary">
+                Baked with patience &amp; fairy lights
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. THE COZY CORNER -->
+    <section class="py-section bg-surface-container-low border-y border-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-lg">
+        <div class="relative rounded-lg overflow-hidden min-h-[440px] flex items-end border border-outline-variant">
+          <img src="__STITCH_ASSET__/19394ca9534c.jpg" alt="Cozy winter cafe window seat with soft fairy lights, a warm cup of coffee, and a hardcover book" class="absolute inset-0 w-full h-full object-cover" data-stitch-original-src="916c1c9264dbdeb6===../../images/cozy_window_seat.jpg">
+          <!-- Cranberry scrim for crisp legibility over photo -->
+          <div class="absolute inset-0 bg-gradient-to-t from-on-surface/95 via-on-surface/70 to-transparent"></div>
+          <div class="relative p-gutter-xl max-w-xl flex flex-col gap-gutter-sm">
+            <span class="font-script text-script-lg text-strawberry-milk">Window seats always warm</span>
+            <h2 class="font-display text-display-md text-on-primary text-balance">
+              The Cozy Corner
+            </h2>
+            <p class="font-body text-body-md text-on-primary text-pretty">
+              Curl up in our cushioned window nook with a wool throw, a borrowed storybook from our oak shelf, and a steaming mug of peppermint cocoa while fairy lights twinkle overhead.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. GALLERY PREVIEW -->
+    <section id="gallery" class="py-section bg-surface">
+      <div class="max-w-7xl mx-auto px-gutter-lg">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-gutter-xl">
+          <div>
+            <span class="font-label text-label-md uppercase tracking-widest text-secondary block mb-gutter-xs">Inside the Bakehouse</span>
+            <h2 class="font-display text-display-md text-on-surface">Postcards from Our Winter</h2>
+          </div>
+          <span class="font-script text-script-lg text-secondary">Snapshots of warm ovens &amp; sweet ribbons</span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-md items-stretch">
+          <div class="md:col-span-5 bg-surface-container-low p-gutter-sm rounded-md border border-outline-variant">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBz-t04Uptz6Eal-5Xl6NQ6WpXsvG0mzhESbfOYvIBJ2APnAsq9rkjM_TaQ_qOMdoF0xEps715zEI_Ka_gpsu9btGOYlyRF_GaVwpe_o0XhKKVEHqMJuWA3aAzDgetipXm_-2lSUxFFGMvfipArGJHTcBteIOgk9Bi788YgHJ-icHPW2gGKLqjtZTOW7-p-pQAh8P4TcEohNZlx--AooHJVlyiEmWYLQdyB9jpRnpnaCKt4KM4PSNcRvd30qaBYjkyumtv_d1jT" alt="Festive pink and cream Christmas pastry gift box tied with a cranberry satin ribbon" class="w-full h-72 object-cover rounded-sm" data-stitch-original-src="4e9fac00a9820f5b===../../images/gallery_pastry_box.jpg">
+          </div>
+          <div class="md:col-span-4 bg-surface-container-low p-gutter-sm rounded-md border border-outline-variant">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBleYG4JA0AFH777puymeWEnieopEym9iiqnTy13-qCDg8xr9_5dzsFL6omWQrbdMUljSD7TXHj7UoyWn69Bod0P8ARANIldq0JiD_Sszx3C9JbvrwTvOnEhlWVVzb374yB6ynhPcTYiBehLYgn1VN6tWMLhfWW5qN1nBVpNi1Zs8tRaadB_NSPCQs4VAyrSwE-d2rWzzkzMSDTGiaGpicgrkLGTB9Abq6gZeYyCduQH-BZ4zu4a8CVwMJvYhyrbstrLmjvvLuwKtE" alt="Pastry counter with glass cloches, pink ceramic mugs, and glowing paper stars" class="w-full h-72 object-cover rounded-sm" data-stitch-original-src="2a001f241410f62a===../../images/gallery_cafe_counter.jpg">
+          </div>
+          <div class="md:col-span-3 bg-surface-container-low p-gutter-sm rounded-md border border-outline-variant">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDU9TeYfvy_yzvA-rWyGGFTuFPG-lPSbLxEcvC1lmCeBgb6LpORAgX18gRSM5bu0Ye4zdUzFbJS-S4JRcEgspFEGx6wGqFhsNNJs6IQE7WEEYoTij9QQ25jYj6wSOiM1C6-AftZJm_vzTSo_un4iGz2CISsxAvCIGQgpQNV_JOXwVmNuS0v_Ty1aDAkFO7mSuNgBwcuHixxC3nd30IR1TqxvIywyNHlXX0Xs31kWfiEnSDLMcPSkRKaq7ASNrWYs40sDnr6gQ" alt="Steaming winter latte topped with whipped cream and a fresh ruby berry" class="w-full h-72 object-cover rounded-sm" data-stitch-original-src="29bf594ba6a9c9c8===../../images/hero_inspired_cup.jpg">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. CUSTOMER REVIEWS -->
+    <section class="py-section bg-surface-container border-y border-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-lg">
+        <div class="text-center max-w-2xl mx-auto mb-gutter-xl flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-md uppercase tracking-widest text-secondary">Neighbourhood Love</span>
+          <h2 class="font-display text-display-md text-on-surface">Notes from Our Regulars</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+          <article class="bg-surface-container-low rounded-md border border-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center gap-gutter-xs text-primary" aria-label="5 out of 5 stars">
+                <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+              </div>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty">
+                “Stepping in from the evening chill feels like walking into a Christmas card. Their Gingerbread Cookie Latte is pure December comfort.”
+              </p>
+            </div>
+            <span class="font-script text-script-md text-secondary">— Ananya Kapoor</span>
+          </article>
+
+          <article class="bg-surface-container-low rounded-md border border-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center gap-gutter-xs text-primary" aria-label="5 out of 5 stars">
+                <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+              </div>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty">
+                “The warm vanilla-glazed cinnamon rolls are pillowy and never overly sweet. We reserved the window table and stayed for two hours.”
+              </p>
+            </div>
+            <span class="font-script text-script-md text-secondary">— Rohan &amp; Meera</span>
+          </article>
+
+          <article class="bg-surface-container-low rounded-md border border-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center gap-gutter-xs text-primary" aria-label="5 out of 5 stars">
+                <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+              </div>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty">
+                “Picked up two Christmas Cookie Boxes for our family dinner—every ribbon, stamp, and spiced shortbread star felt so thoughtfully made.”
+              </p>
+            </div>
+            <span class="font-script text-script-md text-secondary">— Tara Deshmukh</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. VISIT US & RESERVATIONS TEASER -->
+    <section id="visit" class="py-section bg-surface">
+      <div class="max-w-7xl mx-auto px-gutter-lg">
+        <div id="reservations" class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+            <span class="font-label text-label-md uppercase tracking-widest text-secondary">Visit Us</span>
+            <h2 class="font-display text-display-md text-on-surface text-balance">
+              Find our little red awning on Pinewood Lane.
+            </h2>
+
+            <div class="flex flex-col gap-gutter-md text-on-surface-variant pt-gutter-xs">
+              <div class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-primary text-body-lg" aria-hidden="true">location_on</span>
+                <div>
+                  <span class="font-title text-title-md text-on-surface block">14 Pinewood Lane, Bandra West</span>
+                  <span class="font-body text-body-sm">Mumbai 400050</span>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-primary text-body-lg" aria-hidden="true">schedule</span>
+                <div class="tabular-nums">
+                  <span class="font-title text-title-md text-on-surface block">Winter Opening Hours</span>
+                  <span class="font-body text-body-sm">Mon–Fri: 8:00 am – 9:00 pm · Sat–Sun: 8:00 am – 10:00 pm</span>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-primary text-body-lg" aria-hidden="true">call</span>
+                <div class="tabular-nums">
+                  <span class="font-title text-title-md text-on-surface block">+91 22 2640 8194</span>
+                  <span class="font-body text-body-sm">hello@littlewinterbakehouse.in</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
+              <a href="#visit" class="inline-flex items-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded-full bg-primary text-on-primary hover:bg-secondary font-label text-label-lg transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">directions</span>
+                <span>Get Directions</span>
+              </a>
+              <a href="#reservations" class="inline-flex items-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded-full bg-surface-container-low text-on-surface border border-secondary hover:bg-surface-container font-label text-label-lg transition-colors duration-state-change">
+                <span>Reserve a Table</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Illustrated Google Maps Placeholder -->
+          <div class="lg:col-span-7">
+            <div class="bg-surface-container p-gutter-md rounded-lg border border-outline-variant">
+              <div class="relative w-full aspect-[16/9] bg-surface-container-low rounded-md overflow-hidden flex items-center justify-center">
+                <svg class="w-full h-full text-outline-variant" viewBox="0 0 800 450" fill="none" aria-label="Illustrated neighbourhood map showing 14 Pinewood Lane">
+                  <rect x="40" y="36" width="210" height="135" rx="12" stroke="currentColor" stroke-width="1.5"></rect>
+                  <rect x="290" y="36" width="240" height="135" rx="12" stroke="currentColor" stroke-width="1.5"></rect>
+                  <rect x="570" y="36" width="190" height="135" rx="12" stroke="currentColor" stroke-width="1.5"></rect>
+                  <rect x="40" y="220" width="210" height="190" rx="12" stroke="currentColor" stroke-width="1.5"></rect>
+                  <rect x="290" y="220" width="240" height="190" rx="12" stroke="currentColor" stroke-width="1.5"></rect>
+                  <rect x="570" y="220" width="190" height="190" rx="12" stroke="currentColor" stroke-width="1.5"></rect>
+                  <path d="M0 195H800" stroke="#C94B59" stroke-width="3" stroke-dasharray="6 5"></path>
+                  <path d="M270 0V450" stroke="currentColor" stroke-width="2"></path>
+                  <path d="M550 0V450" stroke="currentColor" stroke-width="2"></path>
+                  <text x="95" y="182" fill="#6D3E47" font-family="Nunito Sans, sans-serif" font-size="13" letter-spacing="2">PINEWOOD LANE</text>
+                  <text x="580" y="182" fill="#6D3E47" font-family="Nunito Sans, sans-serif" font-size="13" letter-spacing="2">CHAPEL ROAD</text>
+                  <circle cx="410" cy="195" r="24" fill="#F3C5CA"></circle>
+                  <circle cx="410" cy="195" r="10" fill="#A9364B" stroke="#FFFCF8" stroke-width="3"></circle>
+                </svg>
+                <div class="absolute bottom-3 left-3 bg-surface-container-low border border-outline-variant px-gutter-md py-gutter-xs rounded-full flex items-center gap-gutter-xs">
+                  <span class="w-2 h-2 rounded-full bg-primary shrink-0" aria-hidden="true"></span>
+                  <span class="font-label text-label-md text-on-surface">The Little Winter Bakehouse · No. 14</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. NEWSLETTER: LETTERS FROM OUR LITTLE BAKERY -->
+    <section class="py-section bg-surface-container-high border-t border-outline-variant">
+      <div class="max-w-3xl mx-auto px-gutter-lg text-center flex flex-col items-center gap-gutter-md">
+        <span class="font-script text-script-lg text-secondary">Sealed with a cranberry stamp</span>
+        <h2 class="font-display text-display-md text-on-surface">Letters from our little bakery</h2>
+        <p class="font-body text-body-md text-on-surface-variant max-w-prose">
+          Receive our weekly bake schedule, early access to Christmas gift boxes, and cozy winter recipes.
+        </p>
+
+        <form id="newsletter-form" class="w-full max-w-md flex flex-col sm:flex-row gap-gutter-sm pt-gutter-xs">
+          <label class="flex-1 relative flex items-center">
+            <span class="sr-only text-on-surface">Email address</span>
+            <input id="newsletter-email" type="email" required placeholder="you@wintermail.in" inputmode="email" class="w-full px-gutter-md py-gutter-sm rounded-full bg-surface-container-low border border-outline-variant text-on-surface placeholder:text-on-surface-variant font-body text-body-sm focus:border-secondary focus:ring-1 focus:ring-secondary focus:outline-none">
+          </label>
+          <button type="submit" class="px-gutter-lg py-gutter-sm rounded-full bg-primary text-on-primary hover:bg-secondary font-label text-label-lg transition-colors duration-state-change shrink-0">
+            Subscribe
+          </button>
+        </form>
+        <p id="newsletter-status" class="hidden font-script text-script-lg text-secondary" role="status">
+          Thank you! Your winter letter is on its way.
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 12. FOOTER -->
+  <footer class="bg-secondary text-on-secondary">
+    <div class="max-w-7xl mx-auto px-gutter-lg py-section">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-xl pb-gutter-xl border-b border-strawberry-milk/30">
+        <div class="md:col-span-5 flex flex-col gap-gutter-sm">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="w-9 h-9 rounded-full bg-surface-container-low flex items-center justify-center shrink-0" aria-hidden="true">
+              <svg class="w-5 h-5 text-secondary" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M6 15L16 7L26 15"></path>
+                <path d="M9 14V25H23V14"></path>
+                <path d="M13.5 25V20C13.5 18.6 14.6 17.5 16 17.5C17.4 17.5 18.5 18.6 18.5 20V25"></path>
+              </svg>
+            </span>
+            <span class="font-display text-headline-sm text-on-secondary">The Little Winter Bakehouse</span>
+          </div>
+          <p class="font-script text-script-md text-blush-pink">“A little warmth in every cup.”</p>
+          <p class="font-body text-body-sm text-on-secondary max-w-sm">
+            A Christmas storybook bakery and neighbourhood café serving freshly baked pastries, festive drinks, and warm hospitality.
+          </p>
+        </div>
+
+        <div class="md:col-span-3 flex flex-col gap-gutter-sm">
+          <h3 class="font-label text-label-md uppercase tracking-widest text-blush-pink">Explore</h3>
+          <ul class="flex flex-col gap-gutter-xs font-body text-body-sm text-on-secondary">
+            <li><a href="#top" class="hover:text-blush-pink transition-colors">Home</a></li>
+            <li><a href="#menu" class="hover:text-blush-pink transition-colors">Our Menu</a></li>
+            <li><a href="#story" class="hover:text-blush-pink transition-colors">Our Story</a></li>
+            <li><a href="#gallery" class="hover:text-blush-pink transition-colors">Gallery</a></li>
+            <li><a href="#reservations" class="hover:text-blush-pink transition-colors">Reservations</a></li>
+            <li><a href="#visit" class="hover:text-blush-pink transition-colors">Visit Us</a></li>
+          </ul>
+        </div>
+
+        <div class="md:col-span-4 flex flex-col gap-gutter-sm">
+          <h3 class="font-label text-label-md uppercase tracking-widest text-blush-pink">Contact &amp; Social</h3>
+          <p class="font-body text-body-sm text-on-secondary">14 Pinewood Lane, Bandra West, Mumbai 400050</p>
+          <p class="font-body text-body-sm text-on-secondary tabular-nums">+91 22 2640 8194 · hello@littlewinterbakehouse.in</p>
+          <div class="flex items-center gap-gutter-md pt-gutter-xs font-label text-label-md">
+            <a href="#top" class="hover:text-blush-pink transition-colors">Instagram</a>
+            <a href="#top" class="hover:text-blush-pink transition-colors">Pinterest</a>
+            <a href="#top" class="hover:text-blush-pink transition-colors">Winter Journal</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="pt-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-sm font-body text-body-sm text-on-secondary">
+        <p>© 2026 The Little Winter Bakehouse. All rights reserved.</p>
+        <p class="font-script text-script-md text-blush-pink">Baked with love this Christmas</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive Bag Counter, Menu Tabs, Newsletter & Optional Chimes Toggle -->
+  <script>
+    (function () {
+      var bagCount = 2;
+      var countEl = document.getElementById('bag-count-text');
+      var badgeEl = document.getElementById('bag-counter');
+      var bagBtn = document.getElementById('bag-button');
+
+      document.querySelectorAll('.add-to-bag-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          bagCount += 1;
+          if (countEl) countEl.textContent = String(bagCount);
+          if (bagBtn) bagBtn.setAttribute('aria-label', 'Shopping bag with ' + bagCount + ' items');
+          if (badgeEl) {
+            badgeEl.classList.remove('bag-pop');
+            void badgeEl.offsetWidth;
+            badgeEl.classList.add('bag-pop');
+          }
+          var span = btn.querySelector('span');
+          if (span) {
+            var orig = span.textContent;
+            span.textContent = 'Added';
+            setTimeout(function () { span.textContent = orig; }, 1100);
+          }
+        });
+      });
+
+      var tabBtns = document.querySelectorAll('.menu-tab-btn');
+      var panels = document.querySelectorAll('.menu-panel');
+      tabBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var target = btn.getAttribute('data-menu-tab');
+          tabBtns.forEach(function (b) {
+            b.setAttribute('aria-selected', 'false');
+            b.classList.remove('bg-primary', 'text-on-primary');
+            b.classList.add('bg-surface-container-low', 'text-on-surface', 'border', 'border-outline-variant');
+          });
+          btn.setAttribute('aria-selected', 'true');
+          btn.classList.remove('bg-surface-container-low', 'text-on-surface', 'border', 'border-outline-variant');
+          btn.classList.add('bg-primary', 'text-on-primary');
+
+          panels.forEach(function (p) {
+            if (p.id === 'panel-' + target) {
+              p.classList.remove('hidden');
+            } else {
+              p.classList.add('hidden');
+            }
+          });
+        });
+      });
+
+      var form = document.getElementById('newsletter-form');
+      var status = document.getElementById('newsletter-status');
+      var emailInput = document.getElementById('newsletter-email');
+      if (form && status) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          status.classList.remove('hidden');
+          if (emailInput) emailInput.value = '';
+        });
+      }
+
+      var musicBtn = document.getElementById('music-toggle');
+      var musicLabel = document.getElementById('music-label');
+      if (musicBtn && musicLabel) {
+        musicBtn.addEventListener('click', function () {
+          var isOn = musicBtn.getAttribute('aria-pressed') === 'true';
+          musicBtn.setAttribute('aria-pressed', String(!isOn));
+          musicLabel.textContent = isOn ? 'Chimes Off' : 'Chimes On';
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

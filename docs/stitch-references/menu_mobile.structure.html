@@ -1,0 +1,363 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Menu (Mobile) — The Little Winter Bakehouse</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="e44d5348cb580e16===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'cherry-red': '#C94B59',
+        'cranberry': '#A9364B',
+        'strawberry-milk': '#F3C5CA',
+        'blush-pink': '#F8DFDF',
+        'vanilla-cream': '#FFF6E9',
+        'soft-sage': '#A9B99C',
+        'warm-white': '#FFFCF8',
+        'primary': '#C94B59',
+        'on-primary': '#FFFEFE',
+        'secondary': '#A9364B',
+        'on-secondary': '#FFFCF8',
+        'tertiary': '#A9B99C',
+        'on-tertiary': '#283321',
+        'accent': '#A9364B',
+        'on-accent': '#FFFCF8',
+        'surface': '#FFF6E9',
+        'surface-container-low': '#FFFCF8',
+        'surface-container': '#F8DFDF',
+        'surface-container-high': '#F3C5CA',
+        'on-surface': '#5C1B28',
+        'on-surface-variant': '#6D3E47',
+        'outline': '#8F646C',
+        'outline-variant': '#E8CBD0',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'none': '0px',
+        'xs': '4px',
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'section-lg': '96px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Fraunces"', 'sans-serif'],
+        'headline': ['"Fraunces"', 'sans-serif'],
+        'title': ['"Fraunces"', 'sans-serif'],
+        'body': ['"Nunito Sans"', 'sans-serif'],
+        'label': ['"Nunito Sans"', 'sans-serif'],
+        'script': ['"Caveat"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '70px', letterSpacing: '-1px', fontWeight: '600' }],
+        'display-lg-mobile': ['34px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-md': ['48px', { lineHeight: '54px', letterSpacing: '-0.75px', fontWeight: '600' }],
+        'display-md-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.8px', fontWeight: '700' }],
+        'script-lg': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'script-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '200ms',
+        'image-hover': '400ms',
+        'surface-enter': '300ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'image-hover': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'image-hover': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&amp;family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&amp;family=Nunito+Sans:ital,opsz,wght@0,6..12,400;0,6..12,600;0,6..12,700;1,6..12,400&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="min-h-screen bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary pb-20">
+
+  <!-- 1. ANNOUNCEMENT BAR -->
+  <div class="bg-secondary text-on-secondary border-b border-outline-variant">
+    <div class="px-gutter-md py-gutter-xs flex items-center justify-center gap-gutter-xs text-center">
+      <svg class="w-3 h-3 text-strawberry-milk shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M12 1L14.3 9.7L23 12L14.3 14.3L12 23L9.7 14.3L1 12L9.7 9.7L12 1Z"></path>
+      </svg>
+      <p class="font-label text-label-sm uppercase tracking-wider">
+        The Christmas collection has arrived!
+      </p>
+    </div>
+  </div>
+
+  <!-- 2. COMPACT MOBILE HEADER -->
+  <header class="sticky top-0 z-40 bg-surface border-b border-outline-variant">
+    <div class="px-gutter-md py-gutter-sm flex items-center justify-between gap-gutter-sm">
+      <a href="../home/HomeDesktop.html" class="flex items-center gap-gutter-xs min-w-0">
+        <span class="w-9 h-9 rounded-full bg-surface-container border border-outline-variant flex items-center justify-center shrink-0" aria-hidden="true">
+          <svg class="w-5 h-5 text-secondary" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 15L16 7L26 15"></path>
+            <path d="M9 14V25H23V14"></path>
+            <path d="M13.5 25V20C13.5 18.6 14.6 17.5 16 17.5C17.4 17.5 18.5 18.6 18.5 20V25"></path>
+          </svg>
+        </span>
+        <span class="font-display text-title-md text-on-surface truncate">
+          The Little Winter Bakehouse
+        </span>
+      </a>
+
+      <div class="relative inline-flex items-center shrink-0">
+        <button id="bag-button" type="button" aria-label="Shopping bag with 2 items" class="inline-flex items-center justify-center w-10 h-10 rounded-full border border-outline-variant bg-surface-container-low text-on-surface">
+          <span class="material-symbols-outlined text-body-lg" aria-hidden="true">shopping_bag</span>
+        </button>
+        <span id="bag-counter" role="status" aria-hidden="true" class="absolute -top-1 -right-1 inline-flex items-center justify-center min-w-[20px] h-5 px-gutter-xs rounded-full bg-secondary text-on-secondary tabular-nums pointer-events-none">
+          <span id="bag-count-text" class="font-label text-label-md leading-none">2</span>
+        </span>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- 3. MOBILE TORN-PAPER CROISSANT SHEET (Inspired by Reference Photo) -->
+    <section class="bg-surface-container px-gutter-md py-gutter-lg border-b border-outline-variant">
+      <div class="text-center mb-gutter-md flex flex-col items-center gap-gutter-xs">
+        <span class="font-script text-script-md text-secondary">Fresh from the morning table</span>
+        <h1 class="font-display text-display-md-mobile text-on-surface">Our Winter Menu</h1>
+      </div>
+
+      <!-- Peeking Top Pastry -->
+      <div class="flex justify-center -mb-4 relative z-0 pointer-events-none" aria-hidden="true">
+        <img src="__STITCH_ASSET__/31b4a20f0d8c.jpg" alt class="w-36 h-20 object-cover rounded-t-full border-4 border-surface-container-low" data-stitch-original-src="cf66d0cf1b32e208===../../images/menu_raspberry_croissant.jpg">
+      </div>
+
+      <!-- Torn Top Edge -->
+      <div class="relative z-10 w-full overflow-hidden leading-none pointer-events-none" aria-hidden="true">
+        <svg class="w-full h-5 text-surface-container-low" viewBox="0 0 600 24" preserveAspectRatio="none" fill="currentColor">
+          <path d="M0,24 L0,12 L30,5 L62,15 L95,4 L130,14 L168,6 L205,16 L245,5 L285,15 L325,4 L365,16 L405,6 L445,15 L485,5 L525,16 L565,6 L600,14 L600,24 Z"></path>
+        </svg>
+      </div>
+
+      <div class="relative z-10 bg-surface-container-low px-gutter-md py-gutter-lg">
+        <div class="flex flex-col items-center gap-gutter-xs pb-gutter-md border-b border-dashed border-outline">
+          <svg class="w-10 h-8 text-on-surface" viewBox="0 0 64 44" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M8 31C8 22 18 11 32 11C46 11 56 22 56 31C56 35 51 37 46 35C41 33 37 35 32 35C27 35 23 33 18 35C13 37 8 35 8 31Z"></path>
+            <path d="M22 13C24 20 24 27 22 34"></path>
+            <path d="M32 11C32 19 32 27 32 35"></path>
+            <path d="M42 13C40 20 40 27 42 34"></path>
+          </svg>
+          <span class="font-display italic text-title-lg text-on-surface">Croissant Sheet</span>
+        </div>
+
+        <div class="divide-y divide-dashed divide-outline">
+          <div class="py-gutter-md flex items-center justify-between gap-gutter-sm">
+            <div class="flex items-start gap-gutter-sm min-w-0">
+              <span class="font-display text-headline-sm text-on-surface-variant tabular-nums shrink-0">01</span>
+              <div class="min-w-0">
+                <h2 class="font-title text-title-md text-on-surface">Butter Croissant</h2>
+                <span class="font-title text-title-md text-secondary tabular-nums block">₹210</span>
+              </div>
+            </div>
+            <img src="__STITCH_ASSET__/f11d52caf4c9.jpg" alt="Butter Croissant" class="w-20 h-16 object-cover rounded-sm shrink-0" data-stitch-original-src="b5c14f39ee749d76===../../images/category_freshly_baked.jpg">
+          </div>
+
+          <div class="py-gutter-md flex items-center justify-between gap-gutter-sm">
+            <div class="flex items-start gap-gutter-sm min-w-0">
+              <span class="font-display text-headline-sm text-on-surface-variant tabular-nums shrink-0">02</span>
+              <div class="min-w-0">
+                <h2 class="font-title text-title-md text-on-surface">Raspberry Croissant</h2>
+                <span class="font-title text-title-md text-secondary tabular-nums block">₹265</span>
+              </div>
+            </div>
+            <img src="__STITCH_ASSET__/31b4a20f0d8c.jpg" alt="Raspberry Croissant" class="w-20 h-16 object-cover rounded-sm shrink-0" data-stitch-original-src="cf66d0cf1b32e208===../../images/menu_raspberry_croissant.jpg">
+          </div>
+
+          <div class="py-gutter-md flex items-center justify-between gap-gutter-sm">
+            <div class="flex items-start gap-gutter-sm min-w-0">
+              <span class="font-display text-headline-sm text-on-surface-variant tabular-nums shrink-0">03</span>
+              <div class="min-w-0">
+                <h2 class="font-title text-title-md text-on-surface">Matcha Glazed</h2>
+                <span class="font-title text-title-md text-secondary tabular-nums block">₹280</span>
+              </div>
+            </div>
+            <img src="__STITCH_ASSET__/7181a8a42f62.jpg" alt="Matcha Glazed Croissant" class="w-20 h-16 object-cover rounded-sm shrink-0" data-stitch-original-src="e1fc73336f15d7e7===../../images/menu_matcha_croissant.jpg">
+          </div>
+        </div>
+      </div>
+
+      <!-- Torn Bottom Edge -->
+      <div class="relative z-10 w-full overflow-hidden leading-none pointer-events-none" aria-hidden="true">
+        <svg class="w-full h-5 text-surface-container-low" viewBox="0 0 600 24" preserveAspectRatio="none" fill="currentColor">
+          <path d="M0,0 L600,0 L600,12 L565,6 L525,18 L485,8 L445,19 L405,7 L365,18 L325,8 L285,19 L245,7 L205,18 L168,8 L130,19 L95,7 L62,18 L30,8 L0,16 Z"></path>
+        </svg>
+      </div>
+    </section>
+
+    <!-- 4. MOBILE SEARCH, HORIZONTAL CATEGORY RAIL & DIETARY CHIPS -->
+    <section class="px-gutter-md py-gutter-lg flex flex-col gap-gutter-md">
+      <div class="relative">
+        <span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant text-body-lg pointer-events-none" aria-hidden="true">search</span>
+        <label class="sr-only text-on-surface" for="mobile-search">Search menu</label>
+        <input id="mobile-search" type="search" placeholder="Search lattes, pastries, gift boxes..." class="w-full pl-10 pr-gutter-md py-gutter-xs rounded-full bg-surface-container-low border border-outline-variant text-on-surface placeholder:text-on-surface-variant font-body text-body-sm">
+      </div>
+
+      <!-- Horizontal Scrollable Category Strip -->
+      <div class="flex items-center gap-gutter-xs overflow-x-auto no-scrollbar pb-1" role="tablist" aria-label="Menu categories">
+        <button type="button" data-cat="all" class="m-cat shrink-0 px-gutter-md py-gutter-xs rounded-full bg-primary text-on-primary font-label text-label-sm">All Items</button>
+        <button type="button" data-cat="specials" class="m-cat shrink-0 px-gutter-md py-gutter-xs rounded-full bg-surface-container-low border border-outline-variant text-on-surface font-label text-label-sm">Christmas Specials</button>
+        <button type="button" data-cat="coffee" class="m-cat shrink-0 px-gutter-md py-gutter-xs rounded-full bg-surface-container-low border border-outline-variant text-on-surface font-label text-label-sm">Coffee &amp; Espresso</button>
+        <button type="button" data-cat="hot-chocolate" class="m-cat shrink-0 px-gutter-md py-gutter-xs rounded-full bg-surface-container-low border border-outline-variant text-on-surface font-label text-label-sm">Hot Chocolate</button>
+        <button type="button" data-cat="pastries" class="m-cat shrink-0 px-gutter-md py-gutter-xs rounded-full bg-surface-container-low border border-outline-variant text-on-surface font-label text-label-sm">Pastries</button>
+        <button type="button" data-cat="milkshakes" class="m-cat shrink-0 px-gutter-md py-gutter-xs rounded-full bg-surface-container-low border border-outline-variant text-on-surface font-label text-label-sm">Milkshakes</button>
+        <button type="button" data-cat="gift-boxes" class="m-cat shrink-0 px-gutter-md py-gutter-xs rounded-full bg-surface-container-low border border-outline-variant text-on-surface font-label text-label-sm">Gift Boxes</button>
+      </div>
+
+      <!-- Dietary Chips -->
+      <div class="flex flex-wrap items-center gap-gutter-xs">
+        <span class="px-gutter-sm py-0.5 rounded-full bg-surface-container border border-outline-variant font-label text-label-sm text-on-surface">Eggless</span>
+        <span class="px-gutter-sm py-0.5 rounded-full bg-surface-container-low border border-outline-variant font-label text-label-sm text-on-surface">Vegetarian</span>
+        <span class="px-gutter-sm py-0.5 rounded-full bg-surface-container-low border border-outline-variant font-label text-label-sm text-on-surface">Vegan</span>
+        <span class="px-gutter-sm py-0.5 rounded-full bg-surface-container-low border border-outline-variant font-label text-label-sm text-on-surface">Dairy-free</span>
+      </div>
+
+      <!-- Compact Mobile Horizontal Cards -->
+      <div class="flex flex-col gap-gutter-md pt-gutter-xs">
+
+        <article class="bg-surface-container rounded-md border border-outline-variant p-gutter-sm flex items-center gap-gutter-sm">
+          <img src="__STITCH_ASSET__/7966cbcb2173.jpg" alt="Gingerbread Cookie Latte" class="w-24 h-24 object-cover rounded-sm shrink-0" data-stitch-original-src="772c20b4b0d8e7cd===../../images/special_gingerbread_latte.jpg">
+          <div class="flex-1 min-w-0 flex flex-col gap-1">
+            <span class="font-label text-label-sm text-secondary uppercase">Bestseller · Eggless</span>
+            <h2 class="font-title text-title-md text-on-surface">Gingerbread Cookie Latte</h2>
+            <p class="font-body text-body-sm text-on-surface-variant">Molasses-ginger espresso &amp; spiced cookie.</p>
+            <div class="flex items-center justify-between pt-1">
+              <span class="font-title text-title-md text-on-surface tabular-nums">₹320</span>
+              <button type="button" class="add-to-bag-btn px-gutter-md py-1 rounded-full bg-primary text-on-primary font-label text-label-sm"><span>Add</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="bg-surface-container-low rounded-md border border-outline-variant p-gutter-sm flex items-center gap-gutter-sm">
+          <img src="__STITCH_ASSET__/2f1735c96812.jpg" alt="Peppermint Hot Chocolate" class="w-24 h-24 object-cover rounded-sm shrink-0" data-stitch-original-src="d186a8d0dc12e50a===../../images/special_peppermint_cocoa.jpg">
+          <div class="flex-1 min-w-0 flex flex-col gap-1">
+            <span class="font-label text-label-sm text-on-tertiary bg-tertiary px-gutter-xs rounded-full w-fit uppercase">Winter Ribbon</span>
+            <h2 class="font-title text-title-md text-on-surface">Peppermint Hot Chocolate</h2>
+            <p class="font-body text-body-sm text-on-surface-variant text-balance">Dark cocoa, mint cream &amp; candy cane.</p>
+            <div class="flex items-center justify-between pt-1">
+              <span class="font-title text-title-md text-on-surface tabular-nums">₹295</span>
+              <button type="button" class="add-to-bag-btn px-gutter-md py-1 rounded-full bg-primary text-on-primary font-label text-label-sm"><span>Add</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="bg-surface-container-high rounded-md border border-outline-variant p-gutter-sm flex items-center gap-gutter-sm">
+          <img src="__STITCH_ASSET__/a088673a5bd9.jpg" alt="Cinnamon Roll with Vanilla Glaze" class="w-24 h-24 object-cover rounded-sm shrink-0" data-stitch-original-src="e0bb1bedff39b12c===../../images/special_cinnamon_roll.jpg">
+          <div class="flex-1 min-w-0 flex flex-col gap-1">
+            <span class="font-label text-label-sm text-on-surface uppercase">Warm Oven · Eggless</span>
+            <h2 class="font-title text-title-md text-on-surface">Cinnamon Roll</h2>
+            <p class="font-body text-body-sm text-on-surface-variant text-balance">Brown-butter brioche with vanilla icing.</p>
+            <div class="flex items-center justify-between pt-1">
+              <span class="font-title text-title-md text-on-surface tabular-nums">₹260</span>
+              <button type="button" class="add-to-bag-btn px-gutter-md py-1 rounded-full bg-primary text-on-primary font-label text-label-sm"><span>Add</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="bg-surface-container-low rounded-md border border-outline-variant p-gutter-sm flex items-center gap-gutter-sm">
+          <img src="__STITCH_ASSET__/3859ae6715df.jpg" alt="Christmas Cookie Hamper" class="w-24 h-24 object-cover rounded-sm shrink-0" data-stitch-original-src="25af1861ab9a8fb4===../../images/gallery_pastry_box.jpg">
+          <div class="flex-1 min-w-0 flex flex-col gap-1">
+            <span class="font-label text-label-sm text-secondary uppercase">Gift Box · Eggless</span>
+            <h2 class="font-title text-title-md text-on-surface">Christmas Cookie Hamper</h2>
+            <p class="font-body text-body-sm text-on-surface-variant">Assorted holiday bakes with satin ribbon.</p>
+            <div class="flex items-center justify-between pt-1">
+              <span class="font-title text-title-md text-on-surface tabular-nums">₹780</span>
+              <button type="button" class="add-to-bag-btn px-gutter-md py-1 rounded-full bg-primary text-on-primary font-label text-label-sm"><span>Add</span></button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Sticky Mobile Bottom Bag Bar -->
+  <div class="fixed bottom-0 inset-x-0 z-40 bg-secondary text-on-secondary px-gutter-md py-gutter-sm border-t border-outline-variant flex items-center justify-between">
+    <div>
+      <span id="mobile-bag-summary" class="font-title text-title-md block tabular-nums">2 items in bag</span>
+      <span class="font-body text-body-sm text-blush-pink">Ready in 12 mins</span>
+    </div>
+    <button type="button" class="px-gutter-lg py-gutter-xs rounded-full bg-surface-container-low text-on-surface font-label text-label-md">
+      View Bag
+    </button>
+  </div>
+
+  <script>
+    (function () {
+      var bagCount = 2;
+      var countEl = document.getElementById('bag-count-text');
+      var summaryEl = document.getElementById('mobile-bag-summary');
+
+      document.querySelectorAll('.add-to-bag-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          bagCount += 1;
+          if (countEl) countEl.textContent = String(bagCount);
+          if (summaryEl) summaryEl.textContent = bagCount + ' items in bag';
+          var span = btn.querySelector('span');
+          if (span) {
+            var orig = span.textContent;
+            span.textContent = 'Added';
+            setTimeout(function () { span.textContent = orig; }, 1000);
+          }
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>
